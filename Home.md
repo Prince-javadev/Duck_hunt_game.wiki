@@ -38,3 +38,4 @@ Adding power-ups or bonuses for consecutive hits.
 Implementing different types of ducks or obstacles.
 Introducing a multiplayer mode where players can compete.
 This wiki provides a snapshot of the Duck Hunt game project made using JavaScript. The game is a fun, interactive shooting experience with room for expansion in terms of levels, design, and features.
+Here is the demo of game -[demo video](https://youtu.be/vxd9V_drMHM)
